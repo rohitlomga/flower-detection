@@ -1,0 +1,88 @@
+
+# =================================
+# PYTHON VIRTUAL ENVIRONMENTS
+# =================================
+
+.venv/
+venv/
+env/
+tfjs_converter_env/
+
+# =================================
+# PYTHON CACHE
+# =================================
+
+__pycache__/
+*.py[cod]
+*$py.class
+
+# =================================
+# JUPYTER NOTEBOOKS
+# =================================
+
+.ipynb_checkpoints/
+
+# =================================
+# DATASETS
+# =================================
+
+dataset/
+data/
+
+# =================================
+# TRAINED MODELS
+# =================================
+
+*.keras
+*.h5
+*.hdf5
+*.pb
+*.tflite
+*.onnx
+*.pkl
+*.joblib
+
+# =================================
+# ENVIRONMENT VARIABLES
+# =================================
+
+.env
+.env.*
+!.env.example
+
+# =================================
+# GENERATED EVALUATION FILES
+# =================================
+
+evaluation/*.png
+evaluation/*.jpg
+
+# =================================
+# LOGS AND TEMPORARY FILES
+# =================================
+
+*.log
+*.tmp
+*.bak
+
+# =================================
+# IDE CONFIGURATION
+# =================================
+
+.vscode/
+.idea/
+
+# =================================
+# FRONTEND DEPENDENCIES
+# =================================
+
+node_modules/
+frontend/dist/
+
+# =================================
+# OPERATING SYSTEM FILES
+# =================================
+
+.DS_Store
+Thumbs.db
+desktop.ini
